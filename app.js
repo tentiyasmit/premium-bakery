@@ -10,8 +10,26 @@ const state = {
             category: 'breads',
             price: 8.50,
             description: 'Naturally leavened for 72 hours, baked on stone. Thick dark crust with a soft, airy, wild-crumb interior.',
-            img: 'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?q=80&w=800',
+            img: 'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=800&auto=format&fit=crop',
             options: ['Whole Loaf', 'Sliced']
+        },
+        {
+            id: 'bread-focaccia',
+            name: 'Rosemary Sea Salt Focaccia',
+            category: 'breads',
+            price: 9.50,
+            description: 'Extra virgin olive oil-drenched dough topped with fresh garden rosemary and hand-harvested Maldon sea salt flakes.',
+            img: 'images/focaccia.png',
+            options: ['Standard Loaf', 'Serve with Balsamic & Olive Oil (+ $3.00)']
+        },
+        {
+            id: 'bread-brioche',
+            name: 'Heritage Brioche Feuilletée',
+            category: 'breads',
+            price: 12.00,
+            description: 'Rich, golden laminated French brioche bread, baked with organic butter and sprinkled with pearl sugar.',
+            img: 'images/brioche.png',
+            options: ['Whole Loaf', 'Individual Portions (Box of 4) (+ $10.00)']
         },
         {
             id: 'pastry-croissant',
@@ -19,7 +37,7 @@ const state = {
             category: 'pastries',
             price: 4.50,
             description: 'Hand-laminated with premium Charentes-Poitou French butter. 81 flaky, melt-in-your-mouth layers.',
-            img: 'https://images.unsplash.com/photo-1530610476181-d83430964d5b?q=80&w=800',
+            img: 'https://images.unsplash.com/photo-1530610476181-d83430964d5b?w=800&auto=format&fit=crop',
             options: ['Freshly Baked (Room Temp)', 'Served Warm']
         },
         {
@@ -28,7 +46,7 @@ const state = {
             category: 'pastries',
             price: 5.20,
             description: 'Buttery flaky pastry filled with two baton bars of luxury Valrhona 64% dark Belgian chocolate.',
-            img: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800',
+            img: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&auto=format&fit=crop',
             options: ['Freshly Baked (Room Temp)', 'Served Warm']
         },
         {
@@ -37,7 +55,7 @@ const state = {
             category: 'pastries',
             price: 28.00,
             description: 'Curated selection of 8 French macarons: Salted Caramel, Pistachio, Madagascar Vanilla, and Raspberry Gold.',
-            img: 'https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=800',
+            img: 'https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800&auto=format&fit=crop',
             options: ['Signature Mix', 'Fruity Selection', 'Chocolate & Caramel Only']
         },
         {
@@ -46,8 +64,26 @@ const state = {
             category: 'pastries',
             price: 7.50,
             description: 'Sweet pastry shell filled with pistachio frangipane, topped with fresh organic raspberries and gold dust.',
-            img: 'https://images.unsplash.com/photo-1519869325930-281384150729?q=80&w=800',
+            img: 'https://images.unsplash.com/photo-1519869325930-281384150729?w=800&auto=format&fit=crop',
             options: ['Single Serving', 'Box of Four (+ $20.00)']
+        },
+        {
+            id: 'pastry-paris-brest',
+            name: 'Hazelnut Praline Paris-Brest',
+            category: 'pastries',
+            price: 9.80,
+            description: 'Crispy ring of choux pastry filled with a luxurious, velvety hazelnut praline mousseline cream and topped with toasted almond flakes.',
+            img: 'images/paris_brest.png',
+            options: ['Single Serving', 'Deluxe Sharing Box of 2 (+ $9.00)']
+        },
+        {
+            id: 'pastry-eclair',
+            name: 'Madagascar Vanilla & Pecan Éclair',
+            category: 'pastries',
+            price: 7.20,
+            description: 'Classic French choux pastry filled with premium Madagascar vanilla bean pastry cream, glazed with caramel and topped with candied pecans.',
+            img: 'images/eclair.png',
+            options: ['Single Serving', 'Trio Selection (+ $14.00)']
         },
         {
             id: 'cake-royal-gold',
@@ -55,8 +91,26 @@ const state = {
             category: 'cakes',
             price: 85.00,
             description: 'Rich dark chocolate cake layered with hazelnut praline and finished with black satin chocolate mirror glaze and 24K gold leaf.',
-            img: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800',
+            img: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&auto=format&fit=crop',
             options: ['6" Serves 8-10', '8" Serves 12-16 (+ $30.00)', 'Gluten-Free 6"']
+        },
+        {
+            id: 'cake-pistachio-rose',
+            name: 'Pistachio Cardamom Rose Cake',
+            category: 'cakes',
+            price: 78.00,
+            description: 'Exquisite pistachio cake layers infused with cardamom syrup, coated in soft rosewater buttercream and adorned with dried rose petals.',
+            img: 'images/pistachio_rose.png',
+            options: ['6" Serves 8-10', '8" Serves 12-16 (+ $35.00)', 'Gluten-Free 6"']
+        },
+        {
+            id: 'cake-black-forest',
+            name: 'Deconstructed Black Forest Gateau',
+            category: 'cakes',
+            price: 82.00,
+            description: 'Modern take on the German classic. Intense Belgian chocolate cake, Kirsch-infused cherries, silky white chocolate mousse, and dark chocolate shavings.',
+            img: 'images/black_forest.png',
+            options: ['6" Serves 8-10', '8" Serves 12-16 (+ $38.00)']
         }
     ],
     cakeBuilder: {
@@ -99,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('.cart-icon-btn').addEventListener('click', toggleCartDrawer);
     document.querySelector('.btn-close-cart').addEventListener('click', toggleCartDrawer);
     drawerOverlay.addEventListener('click', toggleCartDrawer);
-    document.querySelector('.btn-checkout').addEventListener('click', handleCheckout);
+    document.getElementById('btnCheckout').addEventListener('click', openCheckout);
     
     // Menu Events
     tabButtons.forEach(btn => {
@@ -152,7 +206,7 @@ function renderMenu(category) {
         card.className = 'menu-card';
         card.innerHTML = `
             <div class="menu-card-img-wrap">
-                <img class="menu-card-img" src="${product.img}" alt="${product.name}">
+                <img class="menu-card-img" src="${product.img}" alt="${product.name}" onerror="this.onerror=null;this.src='';this.parentElement.classList.add('img-fallback');this.style.display='none';">
                 <span class="menu-card-tag">${product.category}</span>
             </div>
             <div class="menu-card-body">
@@ -186,10 +240,12 @@ window.addProductToCart = function(productId) {
     const optionSelector = document.getElementById(`opt-${product.id}`);
     const selectedOption = optionSelector ? optionSelector.value : product.options[0];
     
-    // Check option price modifier (e.g. Box of Four, 8" cake)
+    // Check option price modifier dynamically (e.g. Box of Four, 8" cake)
     let priceModifier = 0;
-    if (selectedOption.includes('+ $20.00')) priceModifier = 20.00;
-    if (selectedOption.includes('+ $30.00')) priceModifier = 30.00;
+    const priceMatch = selectedOption.match(/\+\s*\$\s*(\d+(?:\.\d{2})?)/);
+    if (priceMatch) {
+        priceModifier = parseFloat(priceMatch[1]);
+    }
     
     const finalPrice = product.price + priceModifier;
     
@@ -277,29 +333,8 @@ window.removeCartItem = function(cartItemId) {
 };
 
 function handleCheckout() {
-    if (state.cart.length === 0) {
-        showToast("Your cart is empty.");
-        return;
-    }
-    
-    // Simulate luxury order submission
-    showToast("Processing luxury delivery details...");
-    setTimeout(() => {
-        state.cart = [];
-        updateCartUI();
-        toggleCartDrawer();
-        
-        // Show success modal
-        const modalIcon = document.querySelector('.modal-icon');
-        const modalTitle = document.querySelector('.modal-title');
-        const modalDesc = document.querySelector('.modal-desc');
-        
-        modalIcon.innerHTML = '✦';
-        modalTitle.textContent = "Your Feast Awaits";
-        modalDesc.innerHTML = "Our chefs have received your order. We are preparing your fresh-baked selection using our cold-fermented doughs. You will receive an SMS confirmation shortly.";
-        
-        modalOverlay.classList.add('active');
-    }, 1500);
+    // now handled by full checkout page
+    openCheckout();
 }
 
 // --- Custom Cake Builder ---
@@ -586,3 +621,219 @@ function showToast(msg) {
         });
     }, 3500);
 }
+
+// =============================================
+// --- Full Checkout Page Logic ---
+// =============================================
+
+const COUPONS = {
+    'GOLD20':    { type: 'percent', value: 20,  label: '20% Off (GOLD20)' },
+    'ARTISAN15': { type: 'percent', value: 15,  label: '15% Off (ARTISAN15)' },
+    'SWEET10':   { type: 'flat',    value: 10,  label: '$10 Off (SWEET10)' },
+};
+const DELIVERY_FEE = 5.00;
+let appliedCoupon = null;
+
+function openCheckout() {
+    if (state.cart.length === 0) {
+        showToast('Your cart is empty.');
+        return;
+    }
+    // Close cart drawer
+    cartDrawer.classList.remove('open');
+    drawerOverlay.classList.remove('active');
+
+    appliedCoupon = null;
+    resetCouponUI();
+    renderCheckoutItems();
+    updateCheckoutSummary();
+    updatePaymentForm('upi');
+
+    document.getElementById('checkoutOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeCheckout() {
+    document.getElementById('checkoutOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+}
+
+function renderCheckoutItems() {
+    const list = document.getElementById('checkoutItemsList');
+    const countBadge = document.getElementById('checkoutItemCount');
+    list.innerHTML = '';
+
+    const totalQty = state.cart.reduce((s, i) => s + i.quantity, 0);
+    countBadge.textContent = `${totalQty} item${totalQty !== 1 ? 's' : ''}`;
+
+    state.cart.forEach(item => {
+        const row = document.createElement('div');
+        row.className = 'checkout-item-row';
+        row.innerHTML = `
+            <img class="checkout-item-img" src="${item.img}" alt="${item.name}"
+                 onerror="this.src='';this.style.background='#1e1e26';">
+            <div class="checkout-item-details">
+                <div class="checkout-item-name">${item.name}</div>
+                <div class="checkout-item-option">${item.customization}</div>
+                <div class="checkout-item-unit-price">$${item.price.toFixed(2)} each</div>
+            </div>
+            <div class="checkout-item-right">
+                <div class="checkout-item-total-price">$${(item.price * item.quantity).toFixed(2)}</div>
+                <div class="checkout-qty-controls">
+                    <button class="co-qty-btn" onclick="coChangeQty('${item.cartItemId}', -1)">−</button>
+                    <span class="co-qty-val">${item.quantity}</span>
+                    <button class="co-qty-btn" onclick="coChangeQty('${item.cartItemId}', 1)">+</button>
+                </div>
+                <button class="co-remove-btn" onclick="coRemoveItem('${item.cartItemId}')" title="Remove">✕</button>
+            </div>
+        `;
+        list.appendChild(row);
+    });
+}
+
+window.coChangeQty = function(cartItemId, delta) {
+    const item = state.cart.find(i => i.cartItemId === cartItemId);
+    if (!item) return;
+    item.quantity += delta;
+    if (item.quantity <= 0) state.cart = state.cart.filter(i => i.cartItemId !== cartItemId);
+    updateCartUI();
+    if (state.cart.length === 0) { closeCheckout(); showToast('Your cart is now empty.'); return; }
+    renderCheckoutItems();
+    updateCheckoutSummary();
+};
+
+window.coRemoveItem = function(cartItemId) {
+    state.cart = state.cart.filter(i => i.cartItemId !== cartItemId);
+    updateCartUI();
+    if (state.cart.length === 0) { closeCheckout(); showToast('Your cart is now empty.'); return; }
+    renderCheckoutItems();
+    updateCheckoutSummary();
+};
+
+function updateCheckoutSummary() {
+    const subtotal = state.cart.reduce((s, i) => s + i.price * i.quantity, 0);
+    let discount = 0;
+    if (appliedCoupon) {
+        discount = appliedCoupon.type === 'percent'
+            ? subtotal * (appliedCoupon.value / 100)
+            : Math.min(appliedCoupon.value, subtotal);
+    }
+    const total = Math.max(0, subtotal - discount) + DELIVERY_FEE;
+
+    document.getElementById('coSubtotal').textContent     = `$${subtotal.toFixed(2)}`;
+    document.getElementById('coDelivery').textContent     = `$${DELIVERY_FEE.toFixed(2)}`;
+    document.getElementById('coTotal').textContent        = `$${total.toFixed(2)}`;
+    document.getElementById('placeOrderTotal').textContent = `$${total.toFixed(2)}`;
+
+    const discountLine = document.getElementById('discountLine');
+    if (appliedCoupon && discount > 0) {
+        discountLine.style.display = 'flex';
+        document.getElementById('discountLabel').textContent = appliedCoupon.label;
+        document.getElementById('coDiscount').textContent    = `-$${discount.toFixed(2)}`;
+    } else {
+        discountLine.style.display = 'none';
+    }
+}
+
+function applyCoupon() {
+    const code  = document.getElementById('couponInput').value.trim().toUpperCase();
+    const msgEl = document.getElementById('couponMessage');
+    if (!code) {
+        msgEl.className = 'coupon-message error';
+        msgEl.textContent = '✕ Please enter a coupon code.';
+        return;
+    }
+    if (COUPONS[code]) {
+        appliedCoupon = { ...COUPONS[code], code };
+        msgEl.className = 'coupon-message success';
+        msgEl.textContent = `✓ Coupon applied — ${appliedCoupon.label}`;
+    } else {
+        appliedCoupon = null;
+        msgEl.className = 'coupon-message error';
+        msgEl.textContent = '✕ Invalid code. Try GOLD20, ARTISAN15 or SWEET10.';
+    }
+    updateCheckoutSummary();
+}
+
+function resetCouponUI() {
+    const input = document.getElementById('couponInput');
+    const msgEl = document.getElementById('couponMessage');
+    if (input) input.value = '';
+    if (msgEl) { msgEl.className = 'coupon-message'; msgEl.textContent = ''; }
+}
+
+function updatePaymentForm(method) {
+    document.querySelectorAll('.payment-form').forEach(f => f.classList.remove('active'));
+    const map = { upi: 'payFormUpi', card: 'payFormCard', cod: 'payFormCod' };
+    const target = document.getElementById(map[method]);
+    if (target) target.classList.add('active');
+}
+
+function placeOrder() {
+    const method = document.querySelector('input[name="paymentMethod"]:checked')?.value;
+    if (method === 'upi') {
+        const upiId = document.getElementById('upiId').value.trim();
+        if (!upiId || !upiId.includes('@')) { showToast('Please enter a valid UPI ID (e.g. name@upi)'); return; }
+    } else if (method === 'card') {
+        const num  = document.getElementById('cardNumber').value.replace(/\s/g, '');
+        const exp  = document.getElementById('cardExpiry').value.trim();
+        const cvv  = document.getElementById('cardCvv').value.trim();
+        const name = document.getElementById('cardName').value.trim();
+        if (num.length < 12 || !exp || cvv.length < 3 || !name) {
+            showToast('Please fill in all card details correctly.'); return;
+        }
+    }
+
+    const btn = document.getElementById('btnPlaceOrder');
+    const totalText = document.getElementById('placeOrderTotal').textContent;
+    btn.innerHTML = '<span>Processing your order...</span><span class="place-order-total">✦</span>';
+    btn.style.opacity = '0.75';
+    btn.disabled = true;
+
+    setTimeout(() => {
+        state.cart = [];
+        appliedCoupon = null;
+        updateCartUI();
+        closeCheckout();
+
+        btn.innerHTML = `<span>Place Order</span><span class="place-order-total" id="placeOrderTotal">${totalText}</span>`;
+        btn.style.opacity = '';
+        btn.disabled = false;
+
+        const methodLabels = { upi: 'UPI', card: 'Card', cod: 'Cash on Delivery' };
+        document.querySelector('.modal-icon').innerHTML = '✦';
+        document.querySelector('.modal-title').textContent = 'Order Placed!';
+        document.querySelector('.modal-desc').innerHTML =
+            `Your order has been placed via <strong>${methodLabels[method] || 'Payment'}</strong>.<br><br>
+             Our master bakers are already preparing your selection with care.
+             You will receive an SMS confirmation shortly. <em>Merci beaucoup!</em>`;
+        modalOverlay.classList.add('active');
+    }, 1800);
+}
+
+// Card number auto-formatter (adds spaces every 4 digits)
+function formatCardNumber(e) {
+    let val = e.target.value.replace(/\D/g, '').slice(0, 16);
+    e.target.value = val.replace(/(\d{4})/g, '$1 ').trim();
+}
+
+// Attach checkout-specific listeners after DOM ready
+document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('btnBackCheckout')?.addEventListener('click', closeCheckout);
+    document.getElementById('btnApplyCoupon')?.addEventListener('click', applyCoupon);
+    document.getElementById('couponInput')?.addEventListener('keydown', e => {
+        if (e.key === 'Enter') applyCoupon();
+    });
+    // Clicking hint codes auto-fills + applies
+    document.querySelectorAll('.coupon-available-hint code').forEach(el => {
+        el.addEventListener('click', () => {
+            document.getElementById('couponInput').value = el.textContent;
+            applyCoupon();
+        });
+    });
+    document.querySelectorAll('input[name="paymentMethod"]').forEach(radio => {
+        radio.addEventListener('change', e => updatePaymentForm(e.target.value));
+    });
+    document.getElementById('cardNumber')?.addEventListener('input', formatCardNumber);
+    document.getElementById('btnPlaceOrder')?.addEventListener('click', placeOrder);
+});
