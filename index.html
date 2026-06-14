@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="L'Étoile Dorée - Ultra-luxury artisanal bakery & patisserie. Indulge in 72-hour cold-fermented sourdough, flaky butter croissants, and bespoke custom celebration cakes.">
+    <title>L'Étoile Dorée | Premium Artisanal Bakery & Patisserie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="mainHeader">
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">L'Étoile Dorée</span>
+        </div>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#heritage">The Craft</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#cake-builder">Bespoke Cakes</a></li>
+                <li><a href="#workshops">Workshops</a></li>
+            </ul>
+        </nav>
+        
+        <div class="header-actions">
+            <button class="cart-icon-btn" id="openCartBtn" aria-label="Open Cart">
+                <!-- Premium Cart SVG Icon -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count">0</span>
+            </button>
+            <a href="#workshops" class="btn-reservation">Book Table</a>
+            <button class="menu-toggle" id="menuToggleBtn" aria-label="Toggle Navigation">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Maison Artisanale de Paris</span>
+            <h1 class="hero-title">Baking as a Fine Art</h1>
+            <p class="hero-desc">Experience organic, stone-baked, and cold-fermented French pastries and bread crafted by master bakers.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn-primary">Explore Menu</a>
+                <a href="#cake-builder" class="btn-secondary">Design a Cake</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage / Craftsmanship Section -->
+    <section class="heritage" id="heritage">
+        <div class="heritage-img-container">
+            <img class="heritage-img" src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800" alt="Baking process sourdough flour">
+            <div class="heritage-badge">
+                <span class="num">100%</span>
+                <span class="lbl">Organic Heirloom Grains</span>
+            </div>
+        </div>
+        
+        <div class="heritage-text">
+            <h2>The 72-Hour Philosophy</h2>
+            <p class="heritage-highlight">We do not rush. We honor the ancient methods of natural wild fermentation, stone milling, and wood-fired hearth ovens.</p>
+            <p class="heritage-desc-block">
+                Every loaf of sourdough at L'Étoile Dorée undergoes a strict 72-hour cold-proofing stage. This slow, cool fermentation allows natural enzymes to break down gluten molecules, developing a complex, custard-like crumb and an amber, caramelised crust that stays fresh naturally.
+            </p>
+            
+            <div class="craft-pillars">
+                <div class="pillar">
+                    <span class="pillar-icon">✦</span>
+                    <div>
+                        <h4>Natural Levain</h4>
+                        <p>We breed our wild-yeast sourdough culture starter using premium organic flour and pure spring water.</p>
+                    </div>
+                </div>
+                <div class="pillar">
+                    <span class="pillar-icon">✦</span>
+                    <div>
+                        <h4>Stone Milling</h4>
+                        <p>Our grain is cold stone-milled daily to preserve nutrients, wheat germ oil, and natural nutty flavor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Artisanal Menu Section -->
+    <section class="menu-section" id="menu">
+        <h2>Our Signature Bakery</h2>
+        
+        <!-- Filter Tabs -->
+        <div class="menu-tabs">
+            <button class="tab-btn active" data-category="all" id="tab-all">All Creations</button>
+            <button class="tab-btn" data-category="breads" id="tab-breads">Artisanal Breads</button>
+            <button class="tab-btn" data-category="pastries" id="tab-pastries">Fine Patisserie</button>
+            <button class="tab-btn" data-category="cakes" id="tab-cakes">Signature Cakes</button>
+        </div>
+        
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+            <!-- Dynamic Menu Cards Rendered by app.js -->
+        </div>
+    </section>
+
+    <!-- Gourmet Custom Cake Builder -->
+    <section class="cake-builder-section" id="cake-builder">
+        <div class="cake-builder-container">
+            <!-- Visual Mockup Canvas -->
+            <div class="cake-preview-canvas">
+                <div class="cake-visual-stack">
+                    <!-- Pedestal Stand -->
+                    <div class="cake-pedestal">
+                        <div class="cake-pedestal-stem"></div>
+                        <div class="cake-pedestal-base"></div>
+                    </div>
+                    
+                    <!-- Cake Topping Container -->
+                    <div class="cake-topping-visual" id="cakeToppingVisual"></div>
+                    
+                    <!-- Top Tier -->
+                    <div class="cake-layer-visual top-tier" id="topTier">
+                        <div class="cake-layer-frosting">
+                            <div class="cake-layer-piping">
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                            </div>
+                            <div class="cake-layer-drips">
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                            </div>
+                            <div class="gold-leaf-specks"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Middle Tier -->
+                    <div class="cake-layer-visual middle-tier" id="middleTier">
+                        <div class="cake-layer-frosting">
+                            <div class="cake-layer-piping">
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                            </div>
+                            <div class="cake-layer-drips">
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                            </div>
+                            <div class="gold-leaf-specks"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bottom Tier -->
+                    <div class="cake-layer-visual bottom-tier" id="bottomTier">
+                        <div class="cake-layer-frosting">
+                            <div class="cake-layer-piping">
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                                <span class="pipe-dot"></span>
+                            </div>
+                            <div class="cake-layer-drips">
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                                <span class="drip"></span>
+                            </div>
+                            <div class="gold-leaf-specks"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Controls Panel -->
+            <div class="cake-builder-controls">
+                <div class="builder-header">
+                    <span class="builder-subtitle">La Création sur Mesure</span>
+                    <h2 class="builder-title" style="text-align: left; margin-bottom: 15px; padding-bottom: 0;">Bespoke Cake Studio</h2>
+                    <p class="builder-desc">Tailor a luxury celebration cake tier by tier. Choose your scale, artisanal crumb base, icing palette, and toppings.</p>
+                </div>
+                
+                <!-- Steps Tracker -->
+                <div class="steps-tracker">
+                    <div class="step-node active" id="node-1">1</div>
+                    <div class="step-node" id="node-2">2</div>
+                    <div class="step-node" id="node-3">3</div>
+                    <div class="step-node" id="node-4">4</div>
+                </div>
+                
+                <!-- Step 1: Size -->
+                <div class="builder-step-content active" id="step-1-content">
+                    <h3 style="margin-bottom: 1.5rem;">Step 1: Choose Cake Size</h3>
+                    <div class="step-options-grid">
+                        <div class="step-option-card selected" data-category="size" data-id="size-1" data-tiers="1" data-price="0">
+                            <span class="option-name">1 Tier (Serves 12)</span>
+                            <span class="option-desc">Perfect for intimate dinner parties.</span>
+                            <span class="option-price-adder">Included</span>
+                        </div>
+                        <div class="step-option-card" data-category="size" data-id="size-2" data-tiers="2" data-price="45">
+                            <span class="option-name">2 Tiers (Serves 28)</span>
+                            <span class="option-desc">Elegant stacked presentation.</span>
+                            <span class="option-price-adder">+$45.00</span>
+                        </div>
+                        <div class="step-option-card" data-category="size" data-id="size-3" data-tiers="3" data-price="90">
+                            <span class="option-name">3 Tiers (Serves 60)</span>
+                            <span class="option-desc">Luxurious grand celebration.</span>
+                            <span class="option-price-adder">+$90.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2: Flavor -->
+                <div class="builder-step-content" id="step-2-content">
+                    <h3 style="margin-bottom: 1.5rem;">Step 2: Selection of Flavor</h3>
+                    <div class="step-options-grid">
+                        <div class="step-option-card selected" data-category="flavor" data-id="flavor-vanilla" data-color="#FAF6F0" data-price="0">
+                            <span class="option-name">Madagascar Vanilla Silk</span>
+                            <span class="option-desc">Pure vanilla bean sponge layered with cream.</span>
+                            <span class="option-price-adder">Included</span>
+                        </div>
+                        <div class="step-option-card" data-category="flavor" data-id="flavor-chocolate" data-color="#3C2114" data-price="10">
+                            <span class="option-name">Belgian Double Chocolate</span>
+                            <span class="option-desc">Rich cocoa crumb loaded with dark ganache.</span>
+                            <span class="option-price-adder">+$10.00</span>
+                        </div>
+                        <div class="step-option-card" data-category="flavor" data-id="flavor-lemon" data-color="#FFF9C4" data-price="15">
+                            <span class="option-name">Sicilian Lemon & Elderflower</span>
+                            <span class="option-desc">Zesty lemon crumb with fragrant floral curd.</span>
+                            <span class="option-price-adder">+$15.00</span>
+                        </div>
+                        <div class="step-option-card" data-category="flavor" data-id="flavor-caramel" data-color="#D7CCC8" data-price="15">
+                            <span class="option-name">Salted Caramel Pecan</span>
+                            <span class="option-desc">Buttery sponge with salted caramel drizzle.</span>
+                            <span class="option-price-adder">+$15.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Frosting Style -->
+                <div class="builder-step-content" id="step-3-content">
+                    <h3 style="margin-bottom: 1.5rem;">Step 3: Choose Frosting Style</h3>
+                    <div class="step-options-grid">
+                        <div class="step-option-card selected" data-category="frosting" data-id="frosting-swiss" data-style="swiss" data-price="0">
+                            <span class="option-name">Swiss Meringue Buttercream</span>
+                            <span class="option-desc">Silky smooth ivory frosting overlay.</span>
+                            <span class="option-price-adder">Included</span>
+                        </div>
+                        <div class="step-option-card" data-category="frosting" data-id="frosting-ganache" data-style="ganache" data-price="5">
+                            <span class="option-name">Textured Chocolate Ganache</span>
+                            <span class="option-desc">Deep dark chocolate drips and coat.</span>
+                            <span class="option-price-adder">+$5.00</span>
+                        </div>
+                        <div class="step-option-card" data-category="frosting" data-id="frosting-lambeth" data-style="lambeth" data-price="15">
+                            <span class="option-name">Vintage Lambeth Piping</span>
+                            <span class="option-desc">Highly detailed royal heritage star borders.</span>
+                            <span class="option-price-adder">+$15.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 4: Toppings -->
+                <div class="builder-step-content" id="step-4-content">
+                    <h3 style="margin-bottom: 1.5rem;">Step 4: Luxury Toppings</h3>
+                    <div class="step-options-grid">
+                        <div class="step-option-card selected" data-category="topping" data-id="topping-none" data-item="none" data-price="0">
+                            <span class="option-name">None</span>
+                            <span class="option-desc">Minimalist, elegant plain frosting.</span>
+                            <span class="option-price-adder">Included</span>
+                        </div>
+                        <div class="step-option-card" data-category="topping" data-id="topping-gold" data-item="gold" data-price="20">
+                            <span class="option-name">24K Gold Leaf Flakes</span>
+                            <span class="option-desc">Fine shimmering edible gold gilding.</span>
+                            <span class="option-price-adder">+$20.00</span>
+                        </div>
+                        <div class="step-option-card" data-category="topping" data-id="topping-berries" data-item="berries" data-price="12">
+                            <span class="option-name">Fresh Organic Berries</span>
+                            <span class="option-desc">Glazed strawberries and forest blackberries.</span>
+                            <span class="option-price-adder">+$12.00</span>
+                        </div>
+                        <div class="step-option-card" data-category="topping" data-id="topping-flowers" data-item="flowers" data-price="25">
+                            <span class="option-name">Sculpted Sugar Orchids</span>
+                            <span class="option-desc">Handcrafted delicate sugar botanicals.</span>
+                            <span class="option-price-adder">+$25.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Builder Navigation Action Row -->
+                <div class="builder-actions-row">
+                    <div class="builder-price-wrap">
+                        <span class="builder-price-label">Estimated Price</span>
+                        <span class="builder-total-price">$65.00</span>
+                    </div>
+                    <div class="builder-buttons">
+                        <button class="btn-builder-nav prev" id="btnBuilderPrev">Back</button>
+                        <button class="btn-builder-nav next" id="btnBuilderNext">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshops Section -->
+    <section class="workshops-section" id="workshops">
+        <div class="workshop-grid">
+            <div class="workshop-showcase">
+                <h2>Baker's Masterclass</h2>
+                <p style="margin-bottom: 2rem;">Ascend your home baking into a premium discipline. Join our head bakers at our custom-built workshops for hand-crafted masterclasses.</p>
+                
+                <div class="workshop-card-main">
+                    <img class="workshop-img" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800" alt="baking class flour kneading">
+                    <div class="workshop-card-body">
+                        <div class="workshop-meta">
+                            <span>Saturdays 10:00 AM</span>
+                            <span>•</span>
+                            <span>Limited to 8 Guests</span>
+                        </div>
+                        <h3 class="workshop-title">The Art of Fermented Sourdough</h3>
+                        <p class="workshop-desc">Master the techniques of ambient temperatures, baker's percentages, crumb hydrations, and shaping artisanal boules.</p>
+                        <div class="workshop-perks">
+                            <div class="perk">
+                                <span>✦</span> 3-Hour Lab Session
+                            </div>
+                            <div class="perk">
+                                <span>✦</span> Starter Culture Jar Included
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Reservation Form Widget -->
+            <div class="booking-widget">
+                <h3 class="booking-title">Secure a Placement</h3>
+                <form class="booking-form" id="reservationForm">
+                    <div class="form-group">
+                        <label class="form-label" for="bookingWorkshop">Select Workshop</label>
+                        <select class="form-control" id="bookingWorkshop" required>
+                            <option value="sourdough">Sourdough Masterclass ($120.00)</option>
+                            <option value="croissant">Classic Butter Lamination ($150.00)</option>
+                            <option value="cakes">Luxury Cake Piping & Mirror Glaze ($180.00)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="bookingName">Your Name</label>
+                        <input type="text" class="form-control" id="bookingName" placeholder="e.g. Eleanor Vance" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="bookingEmail">Email Address</label>
+                        <input type="email" class="form-control" id="bookingEmail" placeholder="e.g. eleanor@vance.com" required>
+                    </div>
+                    <div class="form-group" style="flex-direction: row; gap: 1rem;">
+                        <div style="flex: 1; display: flex; flex-direction: column; gap: 8px;">
+                            <label class="form-label" for="bookingDate">Date</label>
+                            <input type="date" class="form-control" id="bookingDate" required>
+                        </div>
+                        <div style="flex: 1; display: flex; flex-direction: column; gap: 8px;">
+                            <label class="form-label" for="bookingTime">Time Session</label>
+                            <select class="form-control" id="bookingTime" required>
+                                <option value="morning">Morning (10:00 AM)</option>
+                                <option value="afternoon">Afternoon (3:00 PM)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="margin-top: 1rem; width: 100%;">Reserve Class Seat</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide-out Cart Drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3 class="cart-drawer-title">Selected Breads & Pastries</h3>
+            <button class="btn-close-cart" aria-label="Close Cart">✕</button>
+        </div>
+        
+        <!-- Cart Items -->
+        <div class="cart-drawer-body">
+            <!-- Dynamic Cart Items Rendered by app.js -->
+        </div>
+        
+        <!-- Cart Footer -->
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-row">
+                <span class="cart-summary-label">Subtotal</span>
+                <span class="cart-summary-total">$0.00</span>
+            </div>
+            <button class="btn-checkout">Dispatch Order</button>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Dialog Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-card">
+            <span class="modal-icon">✓</span>
+            <h3 class="modal-title">Table Confirmed</h3>
+            <p class="modal-desc">Your seating is successfully booked. An email summary details has been dispatched to your inbox.</p>
+            <button class="btn-primary btn-modal-close">Close</button>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-logo-desc">
+                <div class="logo">
+                    <span class="logo-icon" style="color: var(--color-gold);">✦</span>
+                    <span class="logo-text" style="font-size: 1.7rem;">L'Étoile Dorée</span>
+                </div>
+                <p class="footer-desc">Crafting the world's finest organic pastries and wood-fired hearth loaves since 1892. Inspired by Parisian heritage.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                    <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                    <a href="#" class="social-link" aria-label="Pinterest">PI</a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="footer-col-title">The Boutique</h4>
+                <ul class="footer-col-links">
+                    <li><a href="#heritage">The Bakery Craft</a></li>
+                    <li><a href="#menu">Menu Offerings</a></li>
+                    <li><a href="#cake-builder">Custom Cake Studio</a></li>
+                    <li><a href="#workshops">Baking Workshops</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="footer-col-title">Open Hours</h4>
+                <ul class="hours-list">
+                    <li class="hours-row"><span class="hours-day">Mon - Fri</span><span>7:00 AM - 7:00 PM</span></li>
+                    <li class="hours-row"><span class="hours-day">Sat</span><span>8:00 AM - 8:00 PM</span></li>
+                    <li class="hours-row"><span class="hours-day">Sun</span><span>8:00 AM - 4:00 PM</span></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4 class="footer-col-title">Mailing Register</h4>
+                <p class="newsletter-text">Subscribe to receive recipe alerts, masterclass schedules, and seasonal baker's reserve details.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to luxury register.'); this.reset();">
+                    <input type="email" class="newsletter-input" placeholder="Enter email address" required aria-label="Newsletter email">
+                    <button type="submit" class="btn-subscribe">Join</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 L'Étoile Dorée Bakery. All rights reserved.</p>
+            <p>Designed with Luxury Aesthetics.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
